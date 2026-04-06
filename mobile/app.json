@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "ShieldHer",
+    "slug": "shieldher",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#C2185B"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.shieldher.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ShieldHer needs your location to send help to you in an emergency.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "ShieldHer needs background location access to track your safety during an active SOS.",
+        "NSMicrophoneUsageDescription": "ShieldHer uses the microphone to detect distress signals and protect you.",
+        "NSCameraUsageDescription": "ShieldHer uses the camera to capture evidence during an emergency."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#C2185B"
+      },
+      "package": "com.shieldher.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "RECORD_AUDIO",
+        "CAMERA",
+        "SEND_SMS",
+        "READ_CONTACTS",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "plugins": [
+      ["expo-location", {
+        "locationAlwaysAndWhenInUsePermission": "ShieldHer needs your location for emergency SOS."
+      }],
+      ["expo-notifications", {
+        "icon": "./assets/notification-icon.png",
+        "color": "#C2185B"
+      }]
+    ]
+  }
+}
